@@ -205,6 +205,7 @@ Compilations and repositories of open geospatial datasets:
 - [Free GIS data](https://freegisdata.rtwilson.com/) - Links to over 500 sites providing freely available geographic datasets.
 - [Public APIs](https://github.com/public-apis-dev/public-apis) - A collective list of free APIs for use in software and web development. ![GitHub stars](https://img.shields.io/github/stars/public-apis-dev/public-apis?style=social)
 - [WRI](https://datasets.wri.org/) - World Resources Institute.
+- [Soho Houses Worldwide Dataset](https://github.com/founden-bot/soho-houses-locations) - Open CC BY 4.0 GeoJSON & CSV dataset of 58 Soho House clubs worldwide with street coordinates and interactive map ([sohomap.cc/datasets](https://sohomap.cc/datasets/)).
 
 ## 📒 Notebooks 
 Some JavaScript notebooks to help you code:
